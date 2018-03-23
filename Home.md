@@ -4,7 +4,7 @@
 * Made a Github repository for this project and added other members of the group as the collaborator.
 * Cloned ns-3 in our machines.
 * Performed initial commit.
-### **Week 1(March 18 - 24,2018)**
+### **Week 2(March 18 - 24,2018)**
 * Learned how to make a topology in ns-3. 
 * Learned how to use a variant of TCP and Rate Adaptation Algorithms.
 * Made the first topology with 4 station nodes and 1 Access point.
