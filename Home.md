@@ -1,7 +1,14 @@
 # **This is a wiki for assignment #4 in CS-821**
 ## **Weekly Progress**
 ### **Week 1(March 11 - 17,2018)**
-* Made a Github repository for this project and added other members of group as collaborator.
+* Made a Github repository for this project and added other members of the group as the collaborator.
 * Cloned ns-3 in our machines.
 * Performed initial commit.
+### **Week 1(March 18 - 24,2018)**
+* Learned how to make a topology in ns-3. 
+* Learned how to use a variant of TCP and Rate Adaptation Algorithms.
+* Made the first topology with 4 station nodes and 1 Access point.
+* Generated Result for that topology.
+* Sent the code and the results of the simulation for the review.
+
 
