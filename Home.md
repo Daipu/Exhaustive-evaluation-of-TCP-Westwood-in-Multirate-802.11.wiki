@@ -13,5 +13,8 @@
 ### **Week 3(March 25 - 1 April,2018)**
 * Discussed about the topology with the class
 * Started reading how to create the topology
+### **Week 4(April 2 - 8,2018)**
+* Made a topology with two AP connected point to point and four wifi-stations with mobility.
+* Sent the code for review.
 
 
