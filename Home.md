@@ -10,5 +10,8 @@
 * Made the first topology with 4 station nodes and 1 Access point.
 * Generated Result for that topology.
 * Sent the code and the results of the simulation for the review.
+### **Week 3(March 25 - 1 April,2018)**
+* Discussed about the topology with the class
+* Started reading how to create the topology
 
 
